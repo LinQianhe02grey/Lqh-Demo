@@ -30,8 +30,8 @@ https://www.bilibili.com/video/BV1kngL6gELy/
 
 **广州4399网络科技有限公司｜游戏策划实习生｜2026.10 - 至今**
 
-- **弹射类游戏**｜设计战斗技能与个性化 UI。
-- **RPG 游戏**｜设计战斗系统和技能系统的 UI 与交互流程。
+- **弹射类游戏**｜弹弹小队-设计战斗技能与个性化 UI。
+- **RPG 游戏**｜代号S-设计战斗系统和技能系统的 UI 与交互流程。
 
 📄 [PVE / PVP 系统策划文档](https://github.com/LinQianhe02grey/Lqh-Demo/tree/4399/4399)
 
