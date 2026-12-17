@@ -28,6 +28,13 @@ https://www.bilibili.com/video/BV1kngL6gELy/
 
 ## Internship
 
+**广州4399网络科技有限公司｜游戏策划实习生｜2026.10 - 至今**
+
+- **弹射类游戏**｜设计战斗技能与个性化 UI。
+- **RPG 游戏**｜设计战斗系统和技能系统的 UI 与交互流程。
+
+📄 [PVE / PVP 系统策划文档](https://github.com/LinQianhe02grey/Lqh-Demo/tree/4399/4399)
+
 **武汉微派网络科技有限公司｜游戏策划实习生｜2026.06 - 2026.08**
 
 参与 Unity / Godot 项目的玩法、交互与体验迭代。
@@ -51,6 +58,7 @@ https://my.feishu.cn/wiki/D87PwkKuKiyjVjkRIOfckVLTnTb
 
 - `main`：个人 Demo / Cardwin 项目与开发记录
 - `weipai-internship-page`：实习视频展示
+- [`4399`](https://github.com/LinQianhe02grey/Lqh-Demo/tree/4399)｜广州 4399 实习策划文档
 
 ## GMTK 2026
 https://linqianhe02grey.itch.io/lifecountdown
